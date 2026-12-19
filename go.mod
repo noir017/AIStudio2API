@@ -30,12 +30,12 @@ require (
 	github.com/wailsapp/wails/v3 v3.0.0-beta.29
 	github.com/zaf/g711 v1.4.0
 	golang.org/x/crypto/x509roots/fallback v0.0.0-20261030153154-30a33513ff6d
-	golang.org/x/image v0.41.0
-	golang.org/x/mod v0.42.0
+	golang.org/x/image v0.49.0
+	golang.org/x/mod v0.43.0
 	golang.org/x/net v0.64.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.50.0
-	golang.org/x/text v0.44.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/text v0.45.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 )
 
