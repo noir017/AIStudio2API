@@ -73,7 +73,7 @@ jobs:
         with:
           go-version-file: go.mod
           cache: false
-      - uses: actions/cache/restore@v5
+      - uses: actions/cache/restore@v6
         with:
           path: |
             ~/go/pkg/mod
@@ -104,7 +104,7 @@ jobs:
       - name: Vet Windows Build
         if: matrix.check == 'vet'
         run: CC=x86_64-w64-mingw32-clang CXX=x86_64-w64-mingw32-clang++ GOOS=windows go vet -mod=readonly -trimpath -tags desktop,production ./...
-      - uses: actions/cache/save@v5
+      - uses: actions/cache/save@v6
         if: github.ref == 'refs/heads/main'
         with:
           path: |
