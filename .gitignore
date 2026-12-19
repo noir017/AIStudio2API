@@ -30,3 +30,6 @@ go.work.sum
 .idea/
 .DS_Store
 Thumbs.db
+
+# 本地 git worktree
+.worktrees/
